@@ -2,6 +2,42 @@ CHANGELOG
 =========
 
 
+2.0.9 (XXXX-XX-XX)
+------------------
+
+**General changes**:
+
+* Updated Flarum core translations (164 added, 4 changed).
+
+
+**Added support for new extensions**:
+
+* [`andrexdd/read-time`](https://github.com/andrexdd/flarum-read-time) (100% complete)
+* [`ernestdefoe/astrolabe`](https://github.com/ernestdefoe/astrolabe) (100% complete)
+
+
+**Updated translations for extensions**:
+
+* [`clarkwinkelmann/flarum-ext-popular-discussion-badge`](https://github.com/clarkwinkelmann/flarum-ext-popular-discussion-badge) (11 changed, 100% complete)
+* [`clarkwinkelmann/flarum-ext-who-read`](https://github.com/clarkwinkelmann/flarum-ext-who-read) (1 added, 23 changed, 100% complete)
+* [`el-choco/editorial`](https://github.com/el-choco/editorial) (69 added, 4 changed, 100% complete)
+* [`ernestdefoe/answers`](https://github.com/ernestdefoe/answers) (4 added, 100% complete)
+* [`ernestdefoe/brainstorm`](https://github.com/ernestdefoe/brainstorm) (60 added, 100% complete)
+* [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (25 added, 100% complete)
+* [`ernestdefoe/community-reviews`](https://github.com/ernestdefoe/community-reviews) (3 changed, 100% complete)
+* [`ernestdefoe/curio`](https://github.com/ernestdefoe/curio) (3 added, 100% complete)
+* [`ernestdefoe/depot`](https://github.com/ernestdefoe/depot) (4 added, 1 changed, 100% complete)
+* [`ernestdefoe/detour`](https://github.com/ernestdefoe/detour) (1 changed, 100% complete)
+* [`ernestdefoe/digest-mail`](https://github.com/ernestdefoe/digest-mail) (48 added, 4 changed, 100% complete)
+* [`ernestdefoe/dossier`](https://github.com/ernestdefoe/dossier) (12 added, 100% complete)
+* [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (17 added, 1 changed, 100% complete)
+* [`ernestdefoe/garage`](https://github.com/ernestdefoe/garage) (34 added, 2 changed, 100% complete)
+* [`ernestdefoe/glimpse`](https://github.com/ernestdefoe/glimpse) (2 changed, 100% complete)
+
+
+All changes: [2.0.8...2.0.9](https://github.com/flarum-lang/ukrainian/compare/2.0.8...2.0.9).
+
+
 2.0.8 (2026-11-29)
 ------------------
 
