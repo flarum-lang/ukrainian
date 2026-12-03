@@ -83,8 +83,16 @@ ernestdefoe-dossier:
       none: 'Тут з’являються завершені збірки учасника з його гаража.'
       pin: 'Закріпити збірки'
       pinned: Закріплено
+      role: '{role} · Команда'
+      team: Команда
     certificates:
+      from_course: 'Сертифікат курсу'
+      hidden: 'Приховано у вашому досьє'
+      hide: Приховати
+      hide_from: 'Приховати «{title}» у вашому досьє'
       picture_of: 'Зображення «{title}»'
+      show: Показати
+      show_on: 'Показати «{title}» у вашому досьє'
       verify: Перевірити
     languages:
       levels:
@@ -159,6 +167,7 @@ ernestdefoe-dossier:
       skills:
         add: 'Додати навичку'
         category: Категорія
+        earned: 'Здобуто на ваших курсах'
         edit: 'Редагувати навичку'
         level: Рівень
         level_percent: 'Рівень у відсотках'
@@ -167,6 +176,7 @@ ernestdefoe-dossier:
         new_option: 'Немає в списку? Додайте власну…'
         pick: 'Вибрати навичку'
         skill: Навичка
+        verified_option: '{name} (підтверджено)'
       timeline:
         add: 'Додати до досвіду й освіти'
         degree: 'Ступінь або курс'
@@ -225,6 +235,8 @@ ernestdefoe-dossier:
       none: '{noun, select, novel {Тут з’являються романи учасника.} story {Тут з’являються оповідання учасника.} book {Тут з’являються книжки учасника.} other {Тут з’являються серії учасника.}}'
     skills:
       other: Інше
+      verified: Підтверджено
+      verified_by: 'Підтверджено курсами: {courses}'
     timeline:
       kinds:
         education: Освіта

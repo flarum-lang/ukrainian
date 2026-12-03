@@ -102,6 +102,7 @@ ernestdefoe-digest-mail:
       content_limits: 'Обмеження вмісту'
       cron_setup: 'Налаштування Cron'
       digest_section_order: 'Порядок розділів дайджесту'
+      email_style: 'Стиль листа'
       extension_integrations: 'Інтеграції розширень'
       last_sent: 'Останнє надсилання'
       queue_settings: 'Налаштування черги'
@@ -326,6 +327,7 @@ ernestdefoe-digest-mail:
       weekly_day_help: 'День тижня, коли надсилаються щотижневі дайджести.'
       weekly_day_label: 'Щотижневий дайджест — день надсилання'
     stats:
+      can_get_digests: 'Учасники, які можуть отримувати дайджести'
       col_datetime: 'Дата й час'
       col_frequency: Періодичність
       col_sent: Надіслано
@@ -336,20 +338,43 @@ ernestdefoe-digest-mail:
       last_sent_prefix: 'Останнє надсилання: '
       loading: Завантаження…
       loading_statistics: 'Завантаження статистики…'
+      members_of_total: 'Учасників: {confirmed} із {total}.'
       never: Ніколи
       next: Далі
       no_data_loaded: 'Дані не завантажено.'
       no_send_history: 'Історії надсилань ще немає. Вона записується починаючи із цієї версії.'
       no_subscribers_found: 'Підписників не знайдено.'
-      of_confirmed_members: 'від учасників із підтвердженою адресою'
+      of_confirmed_members: 'з учасників, які можуть отримувати дайджести'
       page_of: 'Сторінка {page} із {total} — усього {count}'
       pct_of_subscribers: '{pct}% підписників'
       prev: Попередня
       subscribers: Підписники
+      subscribers_hint: 'підписалися на дайджест'
       subscription_rate: 'Частка підписників'
       total_members: 'Усього учасників'
+      unconfirmed_members: 'Не підтвердили електронну адресу: {count, plural, one {# учасник} few {# учасники} many {# учасників} other {# учасника}}.'
       user_count: '{count, plural, one {# користувач} few {# користувачі} many {# користувачів} other {# користувача}}'
       view: Переглянути
+    style:
+      accent_help: 'Колір кнопок у листі. Залиште поле порожнім, щоб використати основний колір форуму.'
+      accent_label: 'Акцентний колір'
+      accent_reset: 'Використати колір форуму'
+      best_replies_help: 'Скільки відповідей із найбільшою кількістю вподобайок за цей період показувати. Потрібне розширення Likes. Значення 0 приховує відповіді.'
+      best_replies_label: 'Найкращі відповіді'
+      classic: Класичний
+      discourse: 'У стилі Discourse'
+      excerpts_help: 'Початок першого допису кожного популярного обговорення під його заголовком.'
+      excerpts_hide: Приховати
+      excerpts_label: Уривки
+      excerpts_show: Показати
+      header_help: 'Якщо логотипу немає, показується назва форуму.'
+      header_label: Шапка
+      header_logo: 'Логотип форуму'
+      header_title: 'Назва форуму'
+      popular_help: 'Скільки найактивніших обговорень за період отримають повноцінну картку. Значення 0 вимикає показ карток.'
+      popular_label: 'Популярні обговорення'
+      style_help: 'Класичний стиль використовує початковий макет. У стилі Discourse показники за період розміщено на тлі кольору форуму, популярні обговорення — на картках, а найкращі відповіді — у бульбашках повідомлень.'
+      style_label: 'Стиль дайджесту'
     tabs:
       order: 'Порядок розділів дайджесту'
       server: 'Налаштування сервера'
@@ -362,6 +387,7 @@ ernestdefoe-digest-mail:
       frequency_label: Періодичність
       heading: 'Надсилання тестового листа'
       help: 'Одразу надішліть справжній дайджест на будь-яку адресу. Вміст формується за правами доступу вашого облікового запису. Це не впливає на заплановані надсилання й токени відписування.'
+      preview_button: 'Переглянути в браузері'
       send_button: 'Надіслати тестовий лист'
       sending_button: Надсилання…
       success: 'Надіслано! Перевірте {email}. Дайджест: {frequency}.'
@@ -417,6 +443,30 @@ ernestdefoe-digest-mail:
       rarest_count_singular: 'Цю відзнаку має лише {count} учасник'
     button:
       visit: 'Відвідати {forum}'
+    discourse:
+      best_replies: 'Найкращі відповіді'
+      footer_notice: 'Ви отримали цей лист, бо вибрали дайджест «{frequency}» від форуму {forum}.'
+      greeting: '{name}, ось ваш огляд подій на форумі {forum} за цей {period}'
+      likes_one: '{count} вподобайка'
+      likes_other: 'Вподобайок: {count}'
+      more_new: 'Більше нових обговорень'
+      people_one: '{count} учасник'
+      people_other: 'Учасників: {count}'
+      popular: 'Популярне за цей {period}'
+      preheader: 'Популярні обговорення, найкращі відповіді й нові учасники на форумі {forum} за цей {period}.'
+      read_reply: 'Прочитати відповідь'
+      replies_one: '{count} відповідь'
+      replies_other: 'Відповідей: {count}'
+      say_hello_one: 'Привітайте нового учасника'
+      say_hello_other: 'Привітайте нових учасників ({count})'
+      started: 'розпочато {time_ago}'
+      stat_discussions_one: 'нове обговорення'
+      stat_discussions_other: 'нових обговорень'
+      stat_members_one: 'новий учасник'
+      stat_members_other: 'нових учасників'
+      stat_replies_one: відповідь
+      stat_replies_other: відповідей
+      stat_unread: 'непрочитаних вами'
     document_title: '{forum} — ваш дайджест ({frequency})'
     favorites:
       unknown_author: Невідомо
@@ -467,11 +517,11 @@ ernestdefoe-digest-mail:
     members:
       joined: 'Приєднався {time_ago}'
     meta:
-      by: 'Автор: {user}'
+      by: 'Автор: {name}'
       last_activity: 'Остання активність: {time_ago}'
-      last_reply_by: 'Остання відповідь від {user}'
+      last_reply_by: 'Остання відповідь від {name}'
       started: 'Почато {time_ago}'
-      started_by: 'Почав обговорення: {user}'
+      started_by: 'Створено користувачем {name}'
     period:
       daily: день
       monthly: місяць

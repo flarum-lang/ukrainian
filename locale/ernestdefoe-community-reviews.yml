@@ -275,11 +275,11 @@ ernestdefoe-community-reviews:
       reports: 'Скарги на відгуки'
       reviews: Відгуки
     notifications:
-      communityReviewsMerchantTagged: '{user} позначає вас як продавця у відгуку про «{item}»'
+      communityReviewsMerchantTagged: 'Користувач {name} позначив вас як продавця у відгуку про {item}'
       communityReviewsMerchantTagged_preference: 'Мене позначають як продавця у відгуку'
-      communityReviewsNewComment: 'Новий коментар до «{item}» від {user}'
+      communityReviewsNewComment: 'Користувач {name} залишив коментар щодо {item}'
       communityReviewsNewComment_preference: 'Хтось коментує товар, який я оцінював або коментував'
-      communityReviewsNewReview: 'Новий відгук про «{item}» від {user}'
+      communityReviewsNewReview: 'Користувач {name} залишив відгук про {item}'
       communityReviewsNewReview_preference: 'Хтось залишає відгук про товар, який я оцінював або коментував'
     owned:
       half: 'У користуванні 1–6 місяців'

@@ -493,6 +493,9 @@ ernestdefoe-curio:
       items: Предмети
       nav: Колекції
       new: 'Нова колекція'
+      played_empty_completed: 'Поки нічого не завершено.'
+      played_empty_in_progress: 'Зараз нічого не проходите.'
+      played_heading: Перебіг
       since: 'Колекціонує з'
       trade: 'Для обміну'
       wanted: 'Список бажань'
