@@ -16,6 +16,13 @@ flarum-pusher:
       server_hostname_help: 'Необов’язково. Укажіть інший хост для під’єднання клієнта, якщо використовуєте власний сервер, сумісний із Pusher (наприклад, soketi). Залиште поле порожнім, щоб використовувати хмарний сервіс Pusher з указаним вище кластером.'
       server_hostname_label: 'Ім’я сервера'
       title: 'Налаштування Pusher'
+    sections:
+      connection:
+        description: 'Ключі зі сторінки App Keys вашого застосунку Pusher.'
+        label: Підключення
+      server:
+        description: 'Потрібно лише для власного сервера, сумісного з Pusher.'
+        label: 'Власний сервер'
   forum:
     discussion_list:
       show_updates_text: '{count, plural, one {Показати # оновлене обговорення} few {Показати # оновлені обговорення} many {Показати # оновлених обговорень} other {Показати оновлені обговорення: #}}'

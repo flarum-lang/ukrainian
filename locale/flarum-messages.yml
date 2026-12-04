@@ -2,10 +2,21 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-messages/uk/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+core:
+  email:
+    notification:
+      types:
+        messageReceived: 'Отримані приватні повідомлення'
 flarum-audit:
   lib:
     browser:
       dialog:
+        group_posted: 'Надіслано приватне повідомлення групі {group_id}'
+        group_started: 'Розпочато приватну розмову з групою {group_id}'
+        message_deleted: 'Остаточно видалено приватне повідомлення користувача {username}'
+        message_edited: 'Відредаговано приватне повідомлення користувача {username}'
+        message_hidden: 'Видалено приватне повідомлення користувача {username}'
+        message_restored: 'Відновлено приватне повідомлення користувача {username}'
         posted: 'Надіслано приватне повідомлення користувачу {username}'
         started: 'Розпочато приватну розмову з користувачем {username}'
 flarum-gdpr:
@@ -18,13 +29,28 @@ flarum-gdpr:
 flarum-messages:
   admin:
     permissions:
+      delete_messages_forever_label: 'Остаточно видаляти повідомлення'
       delete_own_messages_label: 'Видаляти власні повідомлення'
+      edit_own_messages_label: 'Редагувати власні повідомлення'
+      message_groups_label: 'Починати розмови з групами'
       message_users_without_permission_label: 'Надсилати повідомлення користувачам, які не мають дозволу на листування'
       send_messages_label: 'Надсилати приватні повідомлення'
       send_without_throttle_label: 'Надсилати повідомлення без обмеження частоти'
       view_ips_label: 'Переглядати IP-адреси повідомлень'
+    sections:
+      groups:
+        description: 'Розмови, розпочаті одразу з кількома учасниками.'
+        label: 'Групові розмови'
+    settings:
+      allow_group_names_help: 'Учасники, які можуть писати в груповій розмові, можуть дати їй назву. Усі учасники бачитимуть її замість списку учасників. Вимкнення цього налаштування приховує вже задані назви.'
+      allow_group_names_label: 'Дозволити учасникам називати групові розмови'
+      max_recipients_help: 'Скільком учасникам можна одночасно надіслати повідомлення. Якщо одержувачів більше одного, створюється групова розмова. Значення 1 вимикає групові розмови. Максимум — 50.'
+      max_recipients_label: 'Кількість одержувачів на повідомлення'
+      recipient_groups_help: 'Ці групи доступні відправникам із дозволом починати розмови з групами. Типово цей дозвіл мають лише адміністратори. Вимкнення групи тут не вилучає її з наявних розмов. Усі, хто може керувати членством у групі, можуть надавати доступ до повної історії розмови.'
+      recipient_groups_label: 'Групи, які можуть отримувати повідомлення'
   email:
     message_received:
+      group_subject: 'Користувач {user_display_name} надіслав повідомлення вам і ще {count, plural, one {# учаснику} few {# учасникам} many {# учасникам} other {# учасника}}'
       html:
         body: "Користувач {user_display_name} надіслав вам [нове повідомлення]({url}).\n\nВи не отримуватимете нових листів про цю розмову, доки її не прочитаєте.\n"
       plain:
@@ -36,8 +62,14 @@ flarum-messages:
       placeholder: 'Напишіть повідомлення…'
       recipients: Одержувачі
       submit_button: 'Надіслати повідомлення'
+      title: 'Нове повідомлення'
       to: 'Кому:'
+    composer_edit:
+      discard_confirmation: '=> core.forum.composer_edit.discard_confirmation'
+      submit_button: '=> core.ref.save_changes'
+      title: 'Редагування повідомлення'
     dialog_list:
+      group_last_message_preview: '{username}: {content}'
       load_more_button: '=> core.ref.load_more'
       mark_as_read_tooltip: 'Позначити як прочитане'
       own_last_message_preview: 'Ви: {content}'
@@ -49,11 +81,15 @@ flarum-messages:
       cannot_reply_text: 'Цей користувач не може відповідати'
       controls:
         details_button: Деталі
+        leave_button: 'Вийти з розмови'
+        rename_button: 'Перейменувати розмову'
       controls_toggle_label: 'Дії з розмовою'
       details_modal:
         created_at: 'Дата створення'
         recipients: Учасники
         title: 'Відомості про розмову'
+      leave_confirmation: 'Вийти з цієї розмови? Ви більше не бачитимете її й не отримуватимете сповіщень про нові повідомлення. Решта учасників і далі бачитимуть ваші повідомлення.'
+      members_button: '{count, plural, one {# учасник} few {# учасники} many {# учасників} other {# учасника}}'
     header:
       dropdown_tooltip: Повідомлення
     index:
@@ -62,9 +98,22 @@ flarum-messages:
       latest_button: Останні
       newest_button: Нові
       oldest_button: Старі
+    message:
+      deleted_text: 'Це повідомлення видалено.'
+      edited_text: '=> core.forum.post.edited_text'
+      edited_tooltip: '=> core.forum.post.edited_tooltip'
+      read_status:
+        read_by_everyone_tooltip: 'Прочитали всі'
+        read_by_some_tooltip: 'Прочитали {count} із {total}'
+        read_tooltip: Прочитано
+        sent_tooltip: Надіслано
     message_controls:
       delete_button: Видалити
       delete_confirmation: 'Ви впевнені, що хочете видалити це повідомлення? Цю дію неможливо скасувати.'
+      delete_forever_button: '=> core.ref.delete_forever'
+      delete_forever_confirmation: 'Остаточно видалити це повідомлення? Цю дію неможливо скасувати.'
+      edit_button: '=> core.ref.edit'
+      restore_button: '=> core.ref.restore'
     messages_page:
       cannot_send_message_button: 'Неможливо надіслати повідомлення'
       empty_text: 'Нових повідомлень немає'
@@ -77,28 +126,48 @@ flarum-messages:
       stream:
         load_next_button: 'Завантажити наступні повідомлення'
         load_previous_button: 'Завантажити попередні повідомлення'
+        name_removed_text: 'Користувач {username} видалив назву розмови'
+        renamed_text: 'Користувач {username} назвав розмову «{name}»'
         start_of_the_conversation: 'Початок розмови'
         time_lapsed_text: '=> core.forum.post_stream.time_lapsed_text'
+        user_left_text: 'Користувач {username} вийшов із розмови'
       title: Повідомлення
     notifications:
+      message_liked_text: 'Користувач {username} уподобав ваше повідомлення'
       message_received_text: 'Сповіщення про отримане повідомлення від {user}'
+    read_by_modal:
+      title: 'Хто прочитав'
     recipient_selection_modal:
       cannot_reply_text: 'Неможливо відповідати на повідомлення'
+      groups_heading: Групи
+      groups_help: 'Нинішні й майбутні учасники цих груп зможуть прочитати всю розмову. Можна вибрати до 10 груп.'
       title: 'Виберіть одержувачів цього повідомлення'
+    rename_dialog_modal:
+      help_text: 'Цю назву бачать усі учасники розмови. Залиште поле порожнім, щоб показувати список учасників.'
+      name_label: Назва
+      submit_button: Зберегти
+      title: 'Перейменувати розмову'
     search_source:
       conversation_with: 'Розмова з користувачем {username}'
       heading: Повідомлення
     settings:
+      notify_message_liked_label: 'Хтось уподобав моє повідомлення'
       notify_message_received_label: 'Хтось надсилає мені повідомлення'
+      privacy_disclose_read_receipts_label: 'Показувати іншим, коли я прочитаю їхні повідомлення, і бачити, коли вони прочитають мої'
     user_controls:
       cannot_reply_text: 'Цей користувач не може відповідати'
       send_message_button: 'Надіслати повідомлення'
   lib:
     dialog:
+      group_title: '{names}{others, plural, =0 {} other { +#}}'
+      private_group_title: 'Приватна розмова'
       title: 'Листування з користувачем {username}'
+    groups_unavailable_message: 'Ці групи не можуть отримувати повідомлення.'
     no_other_members_message: 'У цій розмові більше нікого немає.'
     recipient_cannot_reply_message: 'Користувач {username} не може відповідати на повідомлення.'
     recipient_unavailable_message: 'Користувач {username} не може отримувати повідомлення.'
+    too_many_groups_message: 'Повідомлення можна надіслати щонайбільше {count} групам.'
+    too_many_recipients_message: '{count, plural, one {Повідомлення можна надіслати лише одному учаснику.} other {Максимальна кількість одержувачів повідомлення — #.}}'
 flarum-statistics:
   admin:
     statistics:

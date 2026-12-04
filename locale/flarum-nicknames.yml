@@ -14,6 +14,13 @@ flarum-nicknames:
         nickname: Псевдонім
     permissions:
       edit_own_nickname_label: 'Редагувати власне псевдо'
+    sections:
+      registration:
+        description: 'Які дані запитуються у нових учасників під час реєстрації.'
+        label: Реєстрація
+      validation:
+        description: 'Вимоги до всіх псевдонімів.'
+        label: 'Перевірка псевдонімів'
     settings:
       max_label: 'Максимальна довжина псевдо'
       min_label: 'Мінімальна довжина псевдо'

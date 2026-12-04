@@ -12,6 +12,10 @@ flarum-akismet:
       title: 'Налаштування Akismet'
     permissions:
       bypass_akismet: 'Обхід Akismet'
+    sections:
+      spam_filtering:
+        description: 'Підключіть обліковий запис Akismet і виберіть, що робити з дописами, які він позначає як спам.'
+        label: 'Фільтрування спаму'
   forum:
     post:
       akismet_flagged_text: 'Akismet позначив як спам'

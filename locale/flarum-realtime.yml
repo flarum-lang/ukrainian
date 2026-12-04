@@ -7,6 +7,16 @@ flarum-realtime:
     permission:
       view-all-typing: 'Бачити, хто пише будь-де на форумі'
       view-who-types: 'Бачити, хто пише'
+    sections:
+      discussion-list:
+        description: 'Як нова активність відображається у відкритому списку обговорень.'
+        label: 'Список обговорень'
+      notifications:
+        description: 'Як показуються сповіщення в реальному часі.'
+        label: Сповіщення
+      typing:
+        description: 'Показувати учасникам, коли хтось пише відповідь.'
+        label: 'Індикатори введення тексту'
     settings:
       index-typing-indicator: 'Індикатор набирання тексту в списку обговорень'
       index-typing-indicator-help: 'Якщо ввімкнено, у списку обговорень поруч із кожним загальнодоступним обговоренням, у якому хтось зараз пише, з’являється ненав’язливий значок. Імена не показуються.'
@@ -36,7 +46,7 @@ flarum-realtime:
       users-are-typing: '{count, plural, =1 {Зараз пише: {users}} one {Зараз пишуть: {users}{others, plural, =1 { та ще #} =0 {} other { та ще #}}} other {Зараз пишуть: {users}{others, plural, =1 { та ще #} =0 {} other { та ще #}}}}'
     user:
       settings:
-        heading: Realtime
+        heading: 'Оновлення в реальному часі'
         typing-indicator-type:
           help: 'Якщо ввімкнено, індикатор показуватиме користувачів, які зараз пишуть. Вимкніть, щоб показувати лише їхню кількість.'
           label: 'Показувати, хто пише'

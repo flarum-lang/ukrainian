@@ -28,6 +28,9 @@ flarum-tags:
       delete_tag_confirmation: 'Ви впевнені, що хочете видалити тег? Обговорення з цим тегом не буде видалено.'
       description_label: Опис
       hide_label: 'Приховати зі списку обговорень'
+      icon_image_animated_webp_text: '=> core.ref.icon_image_animated_webp_text'
+      icon_image_label: '=> core.ref.icon_image'
+      icon_image_text: '=> core.ref.icon_image_text'
       icon_label: '=> core.ref.icon'
       icon_text: '=> core.ref.icon_text'
       name_label: '=> flarum-tags.ref.name'
@@ -43,8 +46,15 @@ flarum-tags:
       bypass_tag_counts_label: 'Ігнорувати вимоги до тегу'
       restrict_by_tag_heading: 'Згідно тегу'
       tag_discussions_label: 'Призначати теги обговоренням'
+    sections:
+      requirements:
+        description: 'Скільки тегів потрібно для кожного нового обговорення. Учасники з дозволом обходити вимоги до тегів можуть публікувати обговорення з будь-якою кількістю тегів.'
+        label: 'Вимоги до тегів'
     settings:
       button_text: '=> flarum-tags.ref.choose_tags'
+    tabs:
+      settings: '=> flarum-tags.admin.tags.settings_heading'
+      tags: '=> flarum-tags.ref.tags'
     tag_settings:
       range_separator_text: ' - '
       required_primary_heading: 'Кількість основних тегів'
@@ -60,6 +70,8 @@ flarum-tags:
       primary_heading: 'Основні теги'
       secondary_heading: 'Додаткові теги'
       settings_heading: Налаштування
+  api:
+    cannot_change_is_primary_message: 'Щоб зробити тег основним або другорядним, змініть порядок тегів.'
   forum:
     all_tags:
       meta_description_text: 'Усі теги'

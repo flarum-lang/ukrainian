@@ -2,10 +2,21 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-mentions/uk/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+core:
+  email:
+    notification:
+      types:
+        groupMentioned: 'Згадки ваших груп'
+        postMentioned: 'Відповіді на ваші дописи'
+        userMentioned: 'Згадки про вас'
 flarum-mentions:
   admin:
     permissions:
       mention_groups_label: 'Згадувані групи'
+    sections:
+      format:
+        description: 'Який синтаксис учасники можуть використовувати для згадування інших учасників.'
+        label: 'Формат згадок'
     settings:
       allow_username_format_label: 'Дозволити формат згадування користувача (@Username)'
       allow_username_format_text: "Поточний формат для згадок користувачів: @\"Display Name\"#ID.\nЦей параметр дозволяє використовувати старий формат @Username, однак він все одно буде перетворений у новий формат після збереження.\n"
@@ -44,6 +55,7 @@ flarum-mentions:
       user_mentioned_text: 'Користувач {username} згадав вас'
     post:
       mentioned_by_more_text: 'Більше {count} відповідей.'
+      mentioned_by_self_only_text: 'На цей допис відповіли {users}.'
       mentioned_by_self_text: '{users} відповіли на це.'
       mentioned_by_text: '{users} відповіли на це.'
       others_text: '=> core.ref.some_others'

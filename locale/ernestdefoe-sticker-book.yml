@@ -19,6 +19,8 @@ ernestdefoe-sticker-book:
       add_starter: 'Додати початкові набори'
       add_sticker: 'Додати наліпку'
       art: 'Зображення наліпки'
+      available_from: 'Доступний із'
+      available_until: 'Доступний до'
       badge_option: 'Видати відзнаку: {name}'
       badge_tag: 'Відзнака: {name}'
       badges_help: 'У FoF Badges можна видати відзнаку учасникам, які завершать набір.'
@@ -47,6 +49,9 @@ ernestdefoe-sticker-book:
       sticker_count: '{count, plural, one {# наліпка} few {# наліпки} many {# наліпок} other {# наліпки}}'
       title: 'Набори й наліпки'
       visible: 'Показувати цей набір учасникам'
+      window_from_tag: 'З {date}'
+      window_help: 'Під час події наліпки з цього набору можуть випадати з пакунків, відкритих між указаними датами. Залиште обидва поля порожніми, щоб набір був доступний постійно. Після завершення періоду учасники зберігають наліпки й можуть показувати їх та обмінюватися ними.'
+      window_until_tag: 'До {date}'
     settings:
       extra_cap: 'Додаткові пакунки на день'
       extra_cap_help: 'Скільки пакунків щонайбільше може заробити учасник за день за дописи й уподобання, крім щоденного безплатного пакунка.'
@@ -78,6 +83,9 @@ ernestdefoe-sticker-book:
         spares: Дублікати
       no_sets: 'Наліпок для збирання ще немає.'
       progress_label: 'Зібрано {have} із {total}'
+      window_ended: 'У пакунках недоступний із {date}, але наліпками можна обмінюватися'
+      window_open: 'Обмежений набір · у пакунках до {date}'
+      window_upcoming: 'У пакунках із {date}'
     board:
       count: '{count} із {total}'
       empty: 'Ще ніхто не відкривав пакунків. Будьте першими!'
@@ -160,6 +168,8 @@ ernestdefoe-sticker-book:
     trade:
       change: Змінити
       message_placeholder: 'Додати примітку (необов’язково)'
+      needed: Бракує
+      needed_hint: 'Першими позначено наліпки, яких у вас ще немає.'
       no_spares_mine: 'У вас ще немає дублікатів. Дублікати — це додаткові примірники наявних у вас наліпок.'
       no_spares_theirs: 'В учасника зараз немає дублікатів. Ви все одно можете надіслати подарунок.'
       pick_member_first: 'Виберіть учасника, щоб переглянути його дублікати.'
@@ -199,6 +209,7 @@ ernestdefoe-sticker-book:
       sticker_book_empty: 'Наліпок для збирання ще немає.'
       sticker_name_invalid: 'Укажіть назву (до 100 символів).'
       sticker_no_pack: 'Зараз у вас немає пакунків для відкриття.'
+      sticker_none_in_packs: 'У пакунках зараз немає доступних наборів наліпок. Ваш пакунок залишиться доступним, доки не з’явиться наступний набір.'
       sticker_not_found: 'Ця наліпка недоступна.'
       sticker_not_yours: 'Можна використовувати лише наліпки зі свого альбому.'
       sticker_post_not_found: 'Цей допис недоступний.'
@@ -217,6 +228,84 @@ ernestdefoe-sticker-book:
       sticker_trade_too_new: 'Ваш обліковий запис ще надто новий, щоб обмінюватися наліпками. Спробуйте через кілька днів.'
       sticker_trade_unavailable: 'Цей учасник не може обмінюватися наліпками.'
       sticker_user_not_found: 'Учасника з таким іменем користувача немає.'
+      sticker_window_invalid: 'Для періоду доступності набору вкажіть дійсну дату початку й пізнішу дату завершення.'
     gdpr:
       delete: 'Видалити наліпки, пакунки, завершені набори, обміни й реакції наліпками учасника.'
       export: 'Наліпки, пакунки, завершені набори, обміни й реакції наліпками.'
+    starter:
+      forest-friends:
+        bear-cub:
+          name: Ведмежа
+        bunny:
+          name: Зайченя
+        description: 'Лісові друзі, які не пропускають жодного пікніка.'
+        fox:
+          name: Лисиця
+        frog:
+          name: Жаба
+        golden-stag:
+          name: 'Золотий олень'
+        hedgehog:
+          name: Їжак
+        name: 'Лісові друзі'
+        owl:
+          name: Сова
+        raccoon:
+          name: Єнот
+      forum-life:
+        404:
+          name: '404'
+        bump:
+          name: 'Піднімаю тему'
+        description: 'Усі внутрішні жарти вашого форуму.'
+        first:
+          name: Перший!
+        lurker:
+          name: 'Мовчазний читач'
+        mod-hammer:
+          name: 'Молоток модератора'
+        name: 'Життя форуму'
+        plus-one:
+          name: '+1'
+        thread-legend:
+          name: 'Легенда обговорення'
+        tldr:
+          name: 'Довго, не читав'
+      snack-attack:
+        avocado:
+          name: Авокадо
+        coffee-cup:
+          name: 'Чашка кави'
+        description: 'Найсмачніші наліпки на форумі. Нуль калорій.'
+        donut:
+          name: Пончик
+        golden-pancake-stack:
+          name: 'Стос золотавих млинців'
+        ice-cream-cone:
+          name: 'Ріжок морозива'
+        name: 'Час перекусити'
+        pizza-slice:
+          name: 'Шматок піци'
+        sushi-roll:
+          name: Суші-рол
+        taco:
+          name: Тако
+      space-cadets:
+        alien-buddy:
+          name: Друг-прибулець
+        astronaut-helmet:
+          name: 'Шолом астронавта'
+        comet:
+          name: Комета
+        description: 'Злітайте в космос і зберіть усю галактику.'
+        moon-face:
+          name: 'Сонний Місяць'
+        name: 'Космічні кадети'
+        ringed-planet:
+          name: 'Планета з кільцями'
+        rocket:
+          name: Ракета
+        supernova:
+          name: Наднова
+        ufo:
+          name: НЛО

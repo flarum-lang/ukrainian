@@ -23,6 +23,7 @@ fof-user-directory:
       load_more_button: '=> core.ref.load_more'
       nav: 'База користувачів'
       refresh_tooltip: '=> core.forum.index.refresh_tooltip'
+      sort_toggle_accessible_label: 'Змінити сортування списку користувачів'
       usercard:
         discussion-count: '{count, plural, one {{count} обговорення} few {{count} обговорення} many {{count} обговорень} other {{count} обговорення}}'
         post-count: '{count, plural, one {{count} допис} few {{count} дописи} many {{count} дописів} other {{count} допису}}'

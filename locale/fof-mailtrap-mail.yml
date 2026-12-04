@@ -13,10 +13,13 @@ core:
       mail_mailtrap_inbox_id_label: 'ID тестової скриньки'
       mail_mailtrap_mode_help: 'Надсилання пошти доставляє листи учасникам. Тестовий режим нічого не надсилає справжнім одержувачам: усі листи потрапляють до тестової скриньки Mailtrap. Це підходить для тестових форумів і розробки.'
       mail_mailtrap_mode_label: Режим
+      mail_mailtrap_webhook_signing_secret_help: 'Необов’язково. Використовується лише в режимі надсилання пошти. Додайте вебхук Email Sending у Mailtrap, виберіть формат JSON і вкажіть URL-адресу з розділу Bounce Handling. Потім вставте сюди 32-символьний шістнадцятковий секрет підпису.'
+      mail_mailtrap_webhook_signing_secret_label: 'Секрет підпису вебхука'
       mailtrap_description: 'Надсилайте листи через API Mailtrap або перехоплюйте їх у тестовій скриньці Mailtrap. Для справжнього надсилання адреса відправника має належати до домену, підтвердженого в Mailtrap.'
       mailtrap_heading: 'Налаштування Mailtrap'
 fof-mailtrap-mail:
   admin:
+    invalid_webhook_secret: 'Введіть 32-символьний шістнадцятковий секрет підпису вебхука.'
     mode:
       sandbox: 'Тестовий режим'
       sending: 'Надсилання пошти'

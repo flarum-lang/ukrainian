@@ -44,6 +44,8 @@ ernestdefoe-renown:
       ernestdefoe-corkboard: Corkboard
       ernestdefoe-kudos: 'Kudos Wall'
       ernestdefoe-panels: Panels
+      ernestdefoe-rosette: Rosette
+      ernestdefoe-syllabus: Syllabus
       ernestdefoe-testimonials: Відгуки
       flarum-likes: Вподобайки
     packs:
@@ -135,7 +137,7 @@ ernestdefoe-renown:
       cap_corkboard: 'Денний ліміт досвіду за завершені картки'
       cap_corkboard_help: 'Максимум досвіду за картки Corkboard за день. Досвід за картку нараховується один раз, щонайменше через годину після її створення й лише на дошці з командою. Потрібно, щоб картку створила інша людина або щоб у ній був контрольний список чи коментар.'
       cap_daily: 'Денний ліміт досвіду'
-      cap_daily_help: 'Скільки досвіду учасник може отримати за день з усіх джерел разом. Зміни, внесені командою форуму, не враховуються.'
+      cap_daily_help: 'Максимальна кількість XP, яку учасник може здобути за день з усіх джерел. Коригування персоналом, завершення курсів і сертифікати (Syllabus), місця й нагороди в конкурсах (Rosette) не враховуються до цієї межі й не обмежуються нею.'
       cap_likes: 'Денний ліміт за отримані вподобання'
       cap_likes_help: 'Скільки досвіду учасник щонайбільше може отримати за вподобання протягом дня.'
       cap_panels_read: 'Денний ліміт досвіду за прочитані розділи'
@@ -163,7 +165,15 @@ ernestdefoe-renown:
       panels_publish: 'Опублікований розділ, раз на розділ (Panels)'
       panels_read: 'Прочитаний розділ, раз на розділ і лише для чужих розділів (Panels)'
       reply: Відповідь
+      rosette_award: 'Кожна нагорода в категорії або почесна відзнака (Rosette)'
+      rosette_entry: 'Заявка на конкурс (один раз за заявку для кожного учасника команди, Rosette)'
+      rosette_place_1: 'Перше місце в конкурсі (Rosette)'
+      rosette_place_2: 'Друге місце в конкурсі (Rosette)'
+      rosette_place_3: 'Третє місце в конкурсі (Rosette)'
       streak: 'День серії Cadence'
+      syllabus_certificate: 'Видано сертифікат (один раз за сертифікат, Syllabus)'
+      syllabus_complete: 'Завершено курс (один раз за курс, Syllabus)'
+      syllabus_enroll: 'Записано на курс (один раз за курс, Syllabus)'
       testimonial: 'Схвалена рекомендація (раз на того, кого рекомендують)'
       visit: 'Перший візит за день'
     status:
@@ -321,7 +331,13 @@ ernestdefoe-renown:
       panels_publish: 'Опубліковані розділи (Panels)'
       panels_read: 'Прочитані розділи (Panels)'
       reply: Відповіді
+      rosette_award: 'Нагороди в конкурсах (Rosette)'
+      rosette_entry: 'Заявки на конкурси (Rosette)'
+      rosette_place: 'Місця в конкурсах (Rosette)'
       streak: 'Дні серії'
+      syllabus_certificate: 'Здобуті сертифікати (Syllabus)'
+      syllabus_complete: 'Завершені курси (Syllabus)'
+      syllabus_enroll: 'Запис на курси (Syllabus)'
       testimonial: Відгуки
       visit: 'Щоденні відвідування'
     toast:

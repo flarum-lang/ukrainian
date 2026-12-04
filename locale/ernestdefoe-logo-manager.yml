@@ -196,6 +196,7 @@ ernestdefoe-logo-manager:
     season_to: До
     season_weather: 'Погодні ефекти'
     season_weather_help: 'Частинки, що рухаються по всій верхній панелі.'
+    season_weather_size: 'Розмір частинок'
     season_when: 'Коли застосовувати'
     season_when_feast: 'Навколо рухомої дати'
     season_when_range: 'Між двома датами'

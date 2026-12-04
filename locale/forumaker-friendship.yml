@@ -55,6 +55,7 @@ forumaker-friendship:
       load_more: 'Завантажити ще'
       title: Історія
     notifications:
+      accepted_text: 'Користувач {name} прийняв ваш запит на дружбу'
       declined_text: 'Користувач {name} відхилив ваш запит на дружбу'
       removed_text: 'Користувач {name} видалив вас із друзів'
       requested_text: 'Користувач {name} хоче додати вас до друзів'
@@ -84,6 +85,7 @@ forumaker-friendship:
     settings:
       notify_declined_label: 'Хтось відхиляє мій запит на дружбу'
       notify_removed_label: 'Хтось видаляє мене з друзів'
+      notify_request_accepted_label: 'Хтось прийняв мій запит на дружбу'
       notify_requested_label: 'Хтось надсилає мені запит на дружбу'
       section_label: Друзі
       show_in_posts: 'Показувати кількість друзів поруч з аватаром у дописах'

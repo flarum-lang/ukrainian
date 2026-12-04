@@ -69,7 +69,7 @@ fof-byobu:
     hero:
       title: '=> fof-byobu.forum.nav.nav_item'
     input:
-      search_recipients: 'Знайдіть одержувача за першими трьома символами...'
+      search_recipients: 'Щоб знайти одержувача, введіть {count, plural, one {перший символ} few {перші # символи} many {перші # символів} other {перші # символу}}…'
     labels:
       recipients: '{count, plural, one {{count} одержувач} few {{count} одержувачі} many {{count} одержувачів} other {{count} одержувача}}'
     modal:

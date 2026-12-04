@@ -25,3 +25,4 @@ fof-author-change:
       no-results: 'Результати відсутні'
       placeholder: 'Пошук користувачів'
       type-more: 'Введіть 3 символи для пошуку в базі даних'
+      type-more-characters: 'Щоб шукати в базі даних, введіть {count, plural, one {# символ} few {# символи} many {# символів} other {# символу}}'
