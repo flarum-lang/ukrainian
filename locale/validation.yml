@@ -54,6 +54,8 @@ validation:
   exists: 'Обраний :attribute некоректний.'
   extensions: 'Файл у полі «:attribute» має мати одне з таких розширень: :values.'
   file: 'У полі «:attribute» має бути файл.'
+  file_too_large: ':attribute завеликий.'
+  file_upload_failed: 'Не вдалося завантажити :attribute.'
   filled: 'Поле :attribute має містити значення.'
   gt:
     array: 'Кількість елементів у полі «:attribute» має становити понад :value.'
