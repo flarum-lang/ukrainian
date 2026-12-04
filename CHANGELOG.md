@@ -2,6 +2,88 @@ CHANGELOG
 =========
 
 
+2.0.10 (2026-12-04)
+-------------------
+
+**General changes**:
+
+* Updated validation translations (1 added).
+
+
+**Added support for new extensions**:
+
+* [`ernestdefoe/callboard`](https://github.com/ernestdefoe/callboard) (100% complete)
+* [`ernestdefoe/duskline`](https://github.com/ernestdefoe/duskline) (100% complete)
+* [`ernestdefoe/livery`](https://github.com/ernestdefoe/livery) (100% complete)
+* [`ernestdefoe/mayfly`](https://github.com/ernestdefoe/mayfly) (100% complete)
+* [`ernestdefoe/postcards`](https://github.com/ernestdefoe/postcards) (100% complete)
+* [`ernestdefoe/stepwise`](https://github.com/ernestdefoe/stepwise) (100% complete)
+* [`flarum/ai`](https://github.com/flarum/ai) (100% complete)
+* [`flarum/mcp`](https://github.com/flarum/mcp) (100% complete)
+* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (100% complete)
+* [`floxum/ad-units`](https://gitlab.com/floxum/extensions/flarum-ext-ad-units) (100% complete)
+* [`huseyinfiliz/theme-transitions`](https://github.com/huseyinfiliz/theme-transitions) (100% complete)
+* [`mrcaspan/flarum2-events-calendar`](https://github.com/MrCaspan/flarum2-events-calendar) (100% complete)
+* [`nwnuyhs/flarum-user-manager`](https://github.com/nwnuyhs/flarum-user-manager) (100% complete)
+* [`walsgit/flarum-custom-heroes`](https://github.com/WalsGit/flarum-custom-heroes) (100% complete)
+
+
+**Updated translations for extensions**:
+
+* [`cengizkemec/flarum-social`](https://github.com/cengizkemec/flarum-social) (1 added, 100% complete)
+* [`ernestdefoe/fanfare`](https://github.com/ernestdefoe/fanfare) (130 added, 1 changed, 100% complete)
+* [`ernestdefoe/giveaways`](https://github.com/ernestdefoe/giveaways) (205 added, 100% complete)
+* [`ernestdefoe/hearth`](https://github.com/ernestdefoe/hearth) (5 added, 100% complete)
+* [`ernestdefoe/hero-builder`](https://github.com/ernestdefoe/hero-builder) (4 added, 100% complete)
+* [`ernestdefoe/kiosk`](https://github.com/ernestdefoe/kiosk) (25 added, 100% complete)
+* [`ernestdefoe/logo-manager`](https://github.com/ernestdefoe/logo-manager) (1 added, 100% complete)
+* [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (2 added, 3 changed, 100% complete)
+* [`ernestdefoe/member-desk`](https://github.com/ernestdefoe/member-desk) (1 added, 100% complete)
+* [`ernestdefoe/member-map`](https://github.com/ernestdefoe/member-map) (5 added, 14 changed, 100% complete)
+* [`ernestdefoe/nameplate`](https://github.com/ernestdefoe/nameplate) (4 added, 100% complete)
+* [`ernestdefoe/phrasebook`](https://github.com/ernestdefoe/phrasebook) (1 added, 100% complete)
+* [`ernestdefoe/renown`](https://github.com/ernestdefoe/renown) (16 added, 1 changed, 100% complete)
+* [`ernestdefoe/secret-santa`](https://github.com/ernestdefoe/secret-santa) (1 changed, 100% complete)
+* [`ernestdefoe/segue`](https://github.com/ernestdefoe/segue) (6 added, 1 changed, 100% complete)
+* [`ernestdefoe/skylight`](https://github.com/ernestdefoe/skylight) (21 added, 1 changed, 100% complete)
+* [`ernestdefoe/sticker-book`](https://github.com/ernestdefoe/sticker-book) (52 added, 100% complete)
+* [`ernestdefoe/syllabus`](https://github.com/ernestdefoe/syllabus) (5 added, 100% complete)
+* [`ernestdefoe/testimonials`](https://github.com/ernestdefoe/testimonials) (14 added, 100% complete)
+* [`ernestdefoe/trust-levels`](https://github.com/ernestdefoe/trust-levels) (24 changed, 100% complete)
+* [`flarum/akismet`](https://github.com/flarum/akismet) (2 added, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (7 added, 100% complete)
+* [`flarum/deck`](https://github.com/flarum/deck) (7 added, 1 changed, 100% complete)
+* [`flarum/emoji`](https://github.com/flarum/emoji) (2 added, 100% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (505 added, 2 changed, 100% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (9 added, 100% complete)
+* [`flarum/likes`](https://github.com/flarum/likes) (2 added, 4 changed, 100% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (6 added, 100% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (57 added, 100% complete)
+* [`flarum/nicknames`](https://github.com/flarum/nicknames) (4 added, 100% complete)
+* [`flarum/pusher`](https://github.com/flarum/pusher) (4 added, 100% complete)
+* [`flarum/realtime`](https://github.com/flarum/realtime) (6 added, 1 changed, 100% complete)
+* [`flarum/statistics`](https://github.com/flarum/statistics) (2 added, 100% complete)
+* [`flarum/sticky`](https://github.com/flarum/sticky) (4 added, 100% complete)
+* [`flarum/subscriptions`](https://github.com/flarum/subscriptions) (4 added, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (8 added, 100% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (1 changed, 100% complete)
+* [`fof/author-change`](https://github.com/FriendsOfFlarum/author-change) (1 added, 100% complete)
+* [`fof/ban-ips`](https://github.com/FriendsOfFlarum/ban-ips) (1 added, 100% complete)
+* [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (1 changed, 100% complete)
+* [`fof/mailtrap-mail`](https://github.com/FriendsOfFlarum/mailtrap-mail) (3 added, 100% complete)
+* [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (11 added, 100% complete)
+* [`fof/recaptcha`](https://github.com/FriendsOfFlarum/recaptcha) (1 added, 100% complete)
+* [`fof/user-directory`](https://github.com/FriendsOfFlarum/user-directory) (1 added, 100% complete)
+* [`forumaker/friendship`](https://github.com/forumaker/Friendship) (2 added, 100% complete)
+* [`forumfortress/flarum`](https://github.com/forum-fortress/flarum) (7 added, 100% complete)
+* [`ianm/log-viewer`](https://github.com/imorland/flarum-ext-log-viewer) (4 added, 100% complete)
+* [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) (3 added, 6 changed, 100% complete)
+* [`ramon/canela`](https://github.com/ram0ng1/canela) (60 added, 31 changed, 100% complete)
+
+
+All changes: [2.0.9...2.0.10](https://github.com/flarum-lang/ukrainian/compare/2.0.9...2.0.10).
+
+
 2.0.9 (2026-12-04)
 ------------------
 
