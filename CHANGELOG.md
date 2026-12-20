@@ -2,6 +2,20 @@ CHANGELOG
 =========
 
 
+1.54.6 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`kbexit/badge-labels`](https://linkrobins.com/Karl/flarum-badge-labels.git) (100% complete)
+* [`kbexit/birdseye`](https://linkrobins.com/Karl/flarum-birdseye.git) (95% complete)
+* [`kbexit/discussion-banners`](https://linkrobins.com/Karl/flarum-discussion-banners.git) (98% complete)
+* [`kbexit/link-gate`](https://linkrobins.com/Karl/flarum-link-gate.git) (100% complete)
+
+
+All changes: [1.54.5...1.54.6](https://github.com/flarum-lang/ukrainian/compare/1.54.5...1.54.6).
+
+
 1.54.5 (2026-11-29)
 -------------------
 
